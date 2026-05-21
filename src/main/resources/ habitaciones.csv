@@ -1,0 +1,6 @@
+numero,descripcion,precioPorNoche,disponible,tipo,atributoExtra
+101,Habitacion individual tranquila,55.0,true,Simple,true
+102,Habitacion doble con vistas,90.0,true,Doble,true
+103,Habitacion doble interior,80.0,false,Doble,false
+201,Suite presidencial,250.0,true,Suite,3
+202,Suite junior,180.0,true,Suite,2
